@@ -162,13 +162,6 @@ Passionate about clean architecture, performance and user experience.
 <img src="https://streak-stats.demolab.com?user=serkanersozz&theme=github-dark&hide_border=true&cache_seconds=60"/>
 </p>
 
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=serkanersozz&theme=github-dark&cache_seconds=60"/>
-</p>
 
 ---
 
